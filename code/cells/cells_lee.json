@@ -1,0 +1,37 @@
+[
+ {
+  "id": "LEE_mono_oracle",
+  "type": "lee",
+  "n": 2100,
+  "reps": 300,
+  "B": 199,
+  "obs": "oracle",
+  "params": {
+   "c0": -2.689,
+   "monotone_place": true
+  }
+ },
+ {
+  "id": "LEE_nonmono_oracle",
+  "type": "lee",
+  "n": 2100,
+  "reps": 300,
+  "B": 199,
+  "obs": "oracle",
+  "params": {
+   "c0": -2.689
+  }
+ },
+ {
+  "id": "LEE_mono_rec",
+  "type": "lee",
+  "n": 2100,
+  "reps": 300,
+  "B": 199,
+  "obs": "rec",
+  "params": {
+   "c0": -2.689,
+   "monotone_place": true
+  }
+ }
+]

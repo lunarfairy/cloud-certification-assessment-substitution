@@ -1,0 +1,68 @@
+{
+ "n_items": 189,
+ "n_K": "107",
+ "n_S": "82",
+ "n_designing": "16",
+ "n_create": "15",
+ "n_create_indirect": "15",
+ "n_eval": "45",
+ "n_eval_indirect": "42",
+ "w_understand": 0.5366058139534884,
+ "w_know_F": 0.20160058139534884,
+ "w_know_C": 0.35710523255813953,
+ "w_know_P": 0.44129418604651155,
+ "w_know_M": 0.0,
+ "n_proj": {
+  "2": 90,
+  "1": 81,
+  "0": 18
+ },
+ "w_names_service_lexical": 0.38900465116279065,
+ "n_A7": "0",
+ "n_A6": "4",
+ "n_A5": "20",
+ "n_SUS": "0",
+ "alpha_inter": {
+  "D1": 0.709,
+  "D2": 0.935,
+  "D3": 0.638,
+  "D6": 0.637,
+  "D7": 0.673,
+  "D4:SEC": 0.756,
+  "D4:REL": 0.78,
+  "D4:PERF": 0.794,
+  "D4:COST": 0.777,
+  "D4:OPS": 0.475,
+  "D4:SUS": -0.003,
+  "D5:A1": 0.552,
+  "D5:A2": 0.625,
+  "D5:A3": 0.461,
+  "D5:A4": 0.618,
+  "D5:A5": 0.619,
+  "D5:A6": 0.236,
+  "D5:A7": NaN
+ },
+ "retest_median": {
+  "retest A": 0.821,
+  "retest B": 0.905
+ },
+ "n_disputed_items": 170,
+ "dims_disputed": {
+  "D5": 100,
+  "D4": 83,
+  "D6": 63,
+  "D7": 59,
+  "D1": 36,
+  "D3": 32,
+  "D2": 20
+ },
+ "tokens_coding": 139937,
+ "tokens_adj": 94079,
+ "models": {
+  "coderA": "claude-sonnet-5",
+  "coderB": "claude-opus-5",
+  "adjudicator": "claude-opus-4-8"
+ },
+ "guide_sha256_16": "6ba4f705ffd59270",
+ "guide_pages": 30
+}

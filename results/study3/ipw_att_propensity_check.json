@@ -1,0 +1,9 @@
+{
+ "cell": "mod_good_n2100 parameters, n=2100, 40 replicates (seeds 1000-1039), oracle covariates",
+ "bias_param_raw": -0.23362,
+ "bias_flex_raw": 0.00272,
+ "sdG": 1.1524179159796346,
+ "bias_param_sd": -0.2027215967060065,
+ "bias_flex_sd": 0.0023602548713309553,
+ "note": "IPW-ATT odds weights; param = main-effects logistic propensity; flex = spline-feature logistic (estimators.propensity learner='flex')"
+}

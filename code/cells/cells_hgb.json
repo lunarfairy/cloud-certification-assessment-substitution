@@ -1,0 +1,43 @@
+[
+ {
+  "id": "HGB_mod_good_n2100",
+  "type": "main",
+  "n": 2100,
+  "reps": 300,
+  "params": {
+   "choice_scale": 3.0,
+   "c0": -2.689
+  },
+  "obs_sets": [
+   "rec",
+   "rec_asp",
+   "rec_asp_prac",
+   "oracle"
+  ],
+  "flex": false,
+  "hgb": true
+ },
+ {
+  "id": "HGB_str_good_n2100",
+  "type": "main",
+  "n": 2100,
+  "reps": 300,
+  "params": {
+   "beta_U": 1.0,
+   "g_U": 0.4,
+   "pl_U": 0.8,
+   "r_U": 0.3,
+   "load_U": 0.35,
+   "choice_scale": 3.0,
+   "c0": -2.911
+  },
+  "obs_sets": [
+   "rec",
+   "rec_asp",
+   "rec_asp_prac",
+   "oracle"
+  ],
+  "flex": false,
+  "hgb": true
+ }
+]

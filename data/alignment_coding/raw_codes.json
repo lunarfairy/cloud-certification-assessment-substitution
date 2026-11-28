@@ -1,0 +1,674 @@
+[
+ {
+  "coder": "A",
+  "run": 1,
+  "batch": 0,
+  "text": "T1.1-K01 | C | 2 | 2 | SEC | NONE | 0 | 2\nT1.1-K02 | F | 2 | 2 | SEC | A2 | 1 | 2\nT1.1-K03 | F | 1 | 2 | REL | A1,A2 | 2 | 2\nT1.1-K04 | C | 2 | 2 | SEC | A2 | 2 | 1\nT1.1-K05 | C | 2 | 2 | SEC | NONE | 1 | 2\nT1.1-S01 | P | 3 | 1 | SEC | A2 | 2 | 1\nT1.1-S02 | P | 6 | 1 | SEC | A3 | 2 | 1\nT1.1-S03 | P | 6 | 1 | SEC | A2,A3 | 0 | 2\nT1.1-S04 | P | 6 | 1 | SEC | A3 | 0 | 2\nT1.1-S05 | P | 5 | 1 | SEC | A2,A4 | 1 | 2\nT1.1-S06 | P | 5 | 1 | SEC | A2,A4 | 0 | 1\nT1.2-K01 | C | 2 | 2 | SEC | A2 | 1 | 1\nT1.2-K02 | F | 2 | 2 | SEC,PERF | A2 | 1 | 2\nT1.2-K03 | C | 2 | 2 | SEC | A2 | 2 | 1\nT1.2-K04 | C | 2 | 2 | SEC | A2 | 1 | 0\nT1.2-K05 | F | 2 | 2 | SEC | A2 | 1 | 2\nT1.2-K06 | F | 2 | 2 | SEC | A1,A4 | 1 | 0\nT1.2-S01 | P | 6 | 1 | SEC,REL | A3 | 2 | 1\nT1.2-S02 | P | 5 | 1 | SEC,REL | A2,A3 | 2 | 1\nT1.2-S03 | P | 3 | 1 | SEC | A2,A3 | 1 | 2\nT1.2-S04 | P | 6 | 1 | SEC | A3 | 0 | 2\nT1.3-K01 | C | 2 | 2 | SEC | A2 | 1 | 1\nT1.3-K02 | C | 2 | 2 | REL | A2,A4 | 1 | 0\nT1.3-K03 | C | 2 | 2 | SEC | A2 | 1 | 0",
+  "error": null,
+  "stop": "end_turn",
+  "usage": {
+   "input_tokens": 3361,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 4888,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 849,
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  }
+ },
+ {
+  "coder": "A",
+  "run": 1,
+  "batch": 1,
+  "text": "T1.3-K04 | C | 2 | 2 | SEC | A2,A4 | 1 | 2\nT1.3-S01 | P | 3 | 1 | SEC | A2,A4 | 0 | 2\nT1.3-S02 | P | 3 | 1 | SEC | A2 | 2 | 2\nT1.3-S03 | P | 3 | 1 | SEC | A2 | 2 | 2\nT1.3-S04 | P | 3 | 1 | SEC | A2 | 1 | 2\nT1.3-S05 | P | 3 | 1 | REL | A2 | 1 | 2\nT1.3-S06 | P | 3 | 1 | SEC | A2,A4 | 1 | 2\nT1.3-S07 | P | 3 | 1 | SEC | A2 | 1 | 2\nT2.1-K01 | F | 2 | 2 | PERF,OPS | A2 | 1 | 2\nT2.1-K02 | F | 2 | 2 | OPS,PERF | A2 | 1 | 2\nT2.1-K03 | C | 2 | 2 | PERF,COST | A2,A4 | 1 | 1\nT2.1-K04 | C | 2 | 2 | PERF,REL | A2,A3 | 1 | 0\nT2.1-K05 | C | 2 | 2 | PERF,REL,OPS | A2,A3 | 1 | 0\nT2.1-K06 | C | 2 | 2 | PERF,COST | A2,A4 | 2 | 0\nT2.1-K07 | C | 2 | 2 | PERF,COST | A2 | 2 | 1\nT2.1-K08 | P | 2 | 2 | OPS,PERF | A2 | 0 | 0\nT2.1-K09 | C | 2 | 2 | REL,PERF | A2,A3 | 2 | 1\nT2.1-K10 | C | 2 | 2 | PERF,REL | A2,A3 | 2 | 0\nT2.1-K11 | C | 2 | 2 | REL,PERF | A2,A3 | 1 | 0\nT2.1-K12 | F | 2 | 2 | COST,OPS,PERF | A2 | 1 | 2\nT2.1-K13 | F | 2 | 2 | PERF,COST | A2 | 2 | 1\nT2.1-K14 | F | 2 | 2 | OPS,PERF | A2 | 0 | 2\nT2.1-K15 | C | 2 | 2 | PERF,REL | A2,A4 | 1 | 2\nT2.1-K16 | C | 2 | 2 | OPS,PERF | A2 | 0 | 1",
+  "error": null,
+  "stop": "end_turn",
+  "usage": {
+   "input_tokens": 3360,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 4888,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 910,
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  }
+ },
+ {
+  "coder": "A",
+  "run": 1,
+  "batch": 2,
+  "text": "T2.1-S01 | C | 6 | 1 | REL,PERF | A2,A3 | 1 | 1\nT2.1-S02 | P | 6 | 1 | PERF,COST | A2,A3,A4 | 2 | 1\nT2.1-S03 | C | 5 | 1 | REL,PERF | A2,A3,A4 | 1 | 1\nT2.1-S04 | F | 3 | 1 | PERF,COST,OPS | A2,A4 | 1 | 2\nT2.1-S05 | C | 5 | 1 | PERF,COST,OPS | A2,A4 | 1 | 1\nT2.1-S06 | C | 5 | 1 | PERF,COST,REL | A1,A2,A3 | 2 | 1\nT2.1-S07 | F | 3 | 1 | PERF,OPS | A2,A3 | 1 | 2\nT2.2-K01 | F | 2 | 2 | REL | A1,A2 | 2 | 2\nT2.2-K02 | F | 2 | 2 | NONE | A2 | 1 | 2\nT2.2-K03 | C | 2 | 2 | NONE | A1,A3 | 2 | 0\nT2.2-K04 | C | 2 | 2 | REL,COST | A2,A4 | 1 | 1\nT2.2-K05 | C | 2 | 2 | REL,PERF | A3,A4 | 1 | 0\nT2.2-K06 | C | 2 | 2 | REL | A2,A4 | 2 | 1\nT2.2-K07 | C | 2 | 2 | OPS | A4 | 1 | 0\nT2.2-K08 | C | 2 | 2 | REL,PERF | A2,A3 | 2 | 1\nT2.2-K09 | C | 2 | 2 | REL,PERF | A2 | 1 | 1\nT2.2-K10 | F | 2 | 2 | REL | A1,A4 | 1 | 2\nT2.2-K11 | C | 2 | 2 | REL,COST | A2,A4 | 2 | 1\nT2.2-K12 | F | 2 | 2 | OPS | A2 | 1 | 2\nT2.2-S01 | P | 6 | 1 | REL,OPS | A2,A3 | 1 | 1\nT2.2-S02 | C | 5 | 1 | REL | A2,A3,A4 | 2 | 1\nT2.2-S03 | P | 4 | 1 | REL,OPS | A1,A4 | 1 | 1\nT2.2-S04 | P | 3 | 1 | REL | A3,A4 | 2 | 1\nT2.2-S05 | P | 3 | 1 | REL | A3 | 2 | 1",
+  "error": null,
+  "stop": "end_turn",
+  "usage": {
+   "input_tokens": 3509,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 4888,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 932,
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  }
+ },
+ {
+  "coder": "A",
+  "run": 1,
+  "batch": 3,
+  "text": "T2.2-S06 | P | 5 | 1 | REL,COST | A2,A4 | 1 | 1\nT2.2-S07 | C | 5 | 1 | REL | A2,A4,A6 | 1 | 2\nT2.2-S08 | C | 3 | 1 | REL,PERF,COST,OPS | A2 | 1 | 2\nT3.1-K01 | F | 2 | 2 | PERF,COST | A2 | 0 | 2\nT3.1-K02 | F | 2 | 2 | PERF | A2 | 2 | 1\nT3.1-K03 | C | 2 | 2 | PERF | A1,A2 | 1 | 0\nT3.1-S01 | P | 5 | 1 | PERF | A1,A2,A4 | 2 | 1\nT3.1-S02 | P | 5 | 1 | PERF | A1,A2,A4 | 1 | 1\nT3.2-K01 | F | 2 | 2 | PERF,COST | A2 | 1 | 2\nT3.2-K02 | C | 2 | 2 | PERF | A1 | 1 | 1\nT3.2-K03 | C | 2 | 2 | PERF,REL | A2 | 1 | 0\nT3.2-K04 | F | 2 | 2 | PERF,COST,OPS | A2 | 2 | 2\nT3.2-K05 | F | 2 | 2 | PERF,COST | A2 | 1 | 2\nT3.2-K06 | F | 2 | 2 | PERF,OPS | A2 | 1 | 2\nT3.2-S01 | P | 3 | 1 | PERF,REL | A2,A3 | 1 | 0\nT3.2-S02 | P | 3 | 1 | PERF,COST | A1,A2 | 2 | 0\nT3.2-S03 | P | 5 | 1 | PERF,COST | A1,A2,A4 | 2 | 2\nT3.2-S04 | P | 5 | 1 | PERF,COST | A1,A2,A4 | 1 | 2\nT3.3-K01 | F | 2 | 2 | REL,PERF | A1 | 2 | 2\nT3.3-K02 | C | 2 | 2 | PERF | A2 | 1 | 1\nT3.3-K03 | C | 2 | 2 | PERF | A1 | 2 | 0\nT3.3-K04 | F | 2 | 2 | PERF,COST | A1,A2,A5 | 1 | 2\nT3.3-K05 | F | 2 | 2 | PERF,REL | A2 | 1 | 2\nT3.3-K06 | F | 2 | 2 | PERF | A2 | 2 | 1",
+  "error": null,
+  "stop": "end_turn",
+  "usage": {
+   "input_tokens": 3551,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 4888,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 920,
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  }
+ },
+ {
+  "coder": "A",
+  "run": 1,
+  "batch": 4,
+  "text": "T3.3-K07 | C | 2 | 2 | PERF,REL | A2 | 2 | 2\nT3.3-K08 | F | 2 | 2 | PERF | A2 | 2 | 2\nT3.3-S01 | P | 3 | 1 | PERF,REL | A2,A3 | 2 | 2\nT3.3-S02 | P | 6 | 1 | PERF,REL | A2,A3 | 2 | 1\nT3.3-S03 | C | 5 | 1 | PERF,COST | A2,A4 | 1 | 1\nT3.3-S04 | C | 5 | 1 | PERF,COST | A2,A4 | 1 | 2\nT3.3-S05 | P | 3 | 1 | PERF | A2,A3 | 1 | 1\nT3.4-K01 | F | 2 | 2 | PERF | A2 | 2 | 2\nT3.4-K02 | P | 2 | 1 | PERF,REL | A1,A2,A3 | 2 | 0\nT3.4-K03 | C | 2 | 2 | PERF,REL | A2 | 2 | 1\nT3.4-K04 | F | 2 | 2 | NONE | A2 | 0 | 2\nT3.4-S01 | P | 6 | 1 | PERF,REL | A3 | 1 | 0\nT3.4-S02 | P | 5 | 1 | PERF | A2,A4 | 2 | 0\nT3.4-S03 | C | 5 | 1 | PERF,COST | A2,A4 | 1 | 0\nT3.4-S04 | C | 5 | 1 | PERF,REL | A2,A4 | 2 | 1\nT3.5-K01 | F | 2 | 2 | PERF | A2 | 0 | 2\nT3.5-K02 | C | 2 | 2 | PERF | A1,A2 | 0 | 0\nT3.5-K03 | F | 2 | 2 | PERF | A2 | 0 | 2\nT3.5-K04 | F | 2 | 2 | PERF | A2 | 0 | 2\nT3.5-K05 | C | 2 | 2 | SEC | A2 | 0 | 0\nT3.5-K06 | F | 2 | 1 | PERF | A1 | 0 | 0\nT3.5-K07 | F | 2 | 2 | PERF | A2 | 0 | 2\nT3.5-S01 | P | 6 | 1 | SEC,PERF | A2,A3 | 0 | 0\nT3.5-S02 | P | 6 | 1 | PERF,REL | A2,A3 | 0 | 0",
+  "error": null,
+  "stop": "end_turn",
+  "usage": {
+   "input_tokens": 3491,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 4888,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 893,
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  }
+ },
+ {
+  "coder": "A",
+  "run": 1,
+  "batch": 5,
+  "text": "T3.5-S03 | P | 6 | 1 | COST,PERF | A2,A3 | 1 | 2\nT3.5-S04 | P | 3 | 1 | NONE | NONE | 0 | 2\nT3.5-S05 | C | 5 | 1 | PERF,COST | A2,A4 | 0 | 2\nT3.5-S06 | P | 3 | 1 | PERF,COST | A2 | 0 | 2\nT3.5-S07 | P | 3 | 1 | PERF,COST | A2 | 0 | 2\nT4.1-K01 | F | 2 | 2 | COST | A2 | 1 | 2\nT4.1-K02 | F | 2 | 2 | COST | A5 | 1 | 2\nT4.1-K03 | F | 2 | 2 | COST | A5 | 1 | 2\nT4.1-K04 | F | 2 | 2 | COST,PERF | A2 | 2 | 2\nT4.1-K05 | C | 2 | 2 | REL,COST | A2,A4 | 1 | 1\nT4.1-K06 | F | 2 | 2 | PERF,COST | A2 | 1 | 2\nT4.1-K07 | C | 2 | 2 | COST | A2,A4 | 1 | 1\nT4.1-K08 | F | 2 | 2 | COST,PERF | A2 | 0 | 2\nT4.1-K09 | C | 2 | 2 | PERF,COST | A1,A2 | 1 | 1\nT4.1-K10 | C | 2 | 2 | COST | A2,A4 | 1 | 1\nT4.1-K11 | C | 2 | 2 | NONE | A2 | 2 | 0\nT4.1-S01 | P | 5 | 1 | COST,PERF | A2,A4 | 2 | 2\nT4.1-S02 | P | 5 | 1 | COST,PERF | A2,A4 | 2 | 2\nT4.1-S03 | P | 5 | 1 | COST | A2,A4,A5 | 1 | 2\nT4.1-S04 | P | 5 | 1 | COST,PERF | A2,A4 | 1 | 2\nT4.1-S05 | P | 3 | 1 | COST | A2 | 1 | 2\nT4.1-S06 | P | 5 | 1 | REL,COST | A2,A4 | 1 | 2\nT4.1-S07 | P | 5 | 1 | COST | A2,A4 | 1 | 2\nT4.1-S08 | P | 5 | 1 | COST | A2,A4 | 1 | 2",
+  "error": null,
+  "stop": "end_turn",
+  "usage": {
+   "input_tokens": 3419,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 4888,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 887,
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  }
+ },
+ {
+  "coder": "A",
+  "run": 1,
+  "batch": 6,
+  "text": "T4.1-S09 | P | 5 | 1 | COST | A2,A4 | 1 | 1\nT4.1-S10 | P | 5 | 1 | COST | A2,A4,A5 | 2 | 1\nT4.2-K01 | F | 2 | 2 | COST,OPS | A5 | 1 | 2\nT4.2-K02 | F | 2 | 2 | COST,OPS | A5 | 1 | 2\nT4.2-K03 | F | 2 | 2 | REL,PERF | A1,A3 | 2 | 2\nT4.2-K04 | F | 2 | 2 | COST | A4,A5 | 2 | 2\nT4.2-K05 | C | 2 | 2 | PERF | A2 | 0 | 1\nT4.2-K06 | F | 2 | 2 | NONE | NONE | 0 | 2\nT4.2-K07 | F | 2 | 2 | COST,PERF | A2,A4 | 2 | 2\nT4.2-K08 | C | 2 | 2 | COST,PERF,OPS | A2,A4 | 1 | 1\nT4.2-K09 | C | 2 | 2 | REL,PERF,COST | A2,A4 | 2 | 1\nT4.2-S01 | P | 5 | 1 | REL,PERF,COST | A2,A3,A4 | 2 | 2\nT4.2-S02 | P | 5 | 1 | REL,PERF,COST | A2,A4 | 2 | 1\nT4.2-S03 | P | 5 | 1 | COST,PERF | A2,A4 | 2 | 2\nT4.2-S04 | C | 4 | 1 | REL | A1,A4 | 2 | 1\nT4.2-S05 | P | 5 | 1 | COST,PERF | A2,A4 | 2 | 2\nT4.2-S06 | P | 5 | 1 | COST,PERF | A2,A4 | 2 | 2\nT4.3-K01 | F | 2 | 2 | COST,OPS | A5 | 1 | 2\nT4.3-K02 | F | 2 | 2 | COST,OPS | A5 | 1 | 2\nT4.3-K03 | C | 2 | 2 | PERF,COST | A2,A4 | 1 | 0\nT4.3-K04 | C | 2 | 2 | COST | A2,A4 | 1 | 0\nT4.3-K05 | P | 2 | 2 | COST,PERF | A2,A5 | 1 | 1\nT4.3-K06 | F | 2 | 2 | REL,PERF | A2 | 1 | 2\nT4.3-K07 | F | 2 | 2 | NONE | A2 | 1 | 1",
+  "error": null,
+  "stop": "end_turn",
+  "usage": {
+   "input_tokens": 3534,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 4888,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 927,
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  }
+ },
+ {
+  "coder": "A",
+  "run": 1,
+  "batch": 7,
+  "text": "T4.3-K08 | F | 2 | 2 | REL,COST | A2,A4 | 2 | 2\nT4.3-K09 | F | 2 | 2 | COST,PERF | A2 | 2 | 2\nT4.3-S01 | P | 6 | 1 | REL,COST | A2,A3,A4 | 1 | 2\nT4.3-S02 | P | 5 | 1 | COST,PERF | A2,A4 | 2 | 1\nT4.3-S03 | P | 5 | 1 | COST,PERF | A2,A4,A5 | 1 | 2\nT4.3-S04 | P | 5 | 1 | COST,PERF | A2,A4,A5 | 0 | 2\nT4.3-S05 | P | 3 | 1 | NONE | A3 | 0 | 1\nT4.4-K01 | F | 2 | 2 | COST,OPS | A5 | 0 | 2\nT4.4-K02 | F | 2 | 2 | COST,OPS | A5 | 0 | 2\nT4.4-K03 | C | 2 | 2 | REL,PERF | A2 | 2 | 1\nT4.4-K04 | F | 2 | 2 | COST | A2,A4,A5 | 2 | 2\nT4.4-K05 | C | 2 | 2 | REL,PERF,COST | A2 | 0 | 0\nT4.4-K06 | C | 2 | 2 | PERF,COST | A2 | 0 | 2\nT4.4-K07 | F | 2 | 2 | PERF,REL | A2 | 1 | 1\nT4.4-S01 | P | 3 | 1 | REL,COST | A2,A3,A4 | 2 | 2\nT4.4-S02 | P | 5 | 1 | REL,COST,PERF | A2,A4 | 0 | 1\nT4.4-S03 | P | 5 | 1 | COST,PERF | A2,A3,A4 | 1 | 2\nT4.4-S04 | P | 5 | 1 | PERF,COST | A2,A4 | 2 | 1\nT4.4-S05 | P | 5 | 1 | COST,PERF | A6 | 1 | 0\nT4.4-S06 | P | 5 | 1 | REL,PERF,COST | A2,A4 | 0 | 1\nT4.4-S07 | P | 5 | 1 | COST,PERF | A2,A4,A5 | 0 | 2",
+  "error": null,
+  "stop": "end_turn",
+  "usage": {
+   "input_tokens": 3389,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 4888,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 834,
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  }
+ },
+ {
+  "coder": "B",
+  "run": 1,
+  "batch": 0,
+  "text": "T1.1-K01 | C | 2 | 2 | SEC,OPS | A2 | 0 | 2\nT1.1-K02 | F | 2 | 2 | SEC | A2 | 2 | 2\nT1.1-K03 | C | 2 | 2 | REL,PERF | A1,A2,A3 | 2 | 2\nT1.1-K04 | C | 2 | 2 | SEC | A2,A4 | 2 | 1\nT1.1-K05 | C | 2 | 2 | SEC,OPS | A1,A4 | 2 | 1\nT1.1-S01 | P | 3 | 1 | SEC | A2 | 2 | 2\nT1.1-S02 | P | 6 | 1 | SEC | A2,A3 | 2 | 2\nT1.1-S03 | P | 6 | 1 | SEC | A2,A3 | 1 | 2\nT1.1-S04 | P | 6 | 1 | SEC,OPS | A2,A3 | 0 | 2\nT1.1-S05 | P | 5 | 2 | SEC | A2,A4 | 2 | 2\nT1.1-S06 | P | 5 | 2 | SEC | A2,A4 | 0 | 2\nT1.2-K01 | C | 2 | 2 | SEC | A2 | 2 | 1\nT1.2-K02 | F | 2 | 2 | SEC,PERF | A2 | 1 | 2\nT1.2-K03 | C | 2 | 2 | SEC | A2,A3 | 2 | 1\nT1.2-K04 | C | 2 | 2 | SEC | A2 | 2 | 1\nT1.2-K05 | F | 2 | 2 | SEC | A2 | 1 | 2\nT1.2-K06 | C | 2 | 2 | SEC | A1,A2 | 2 | 0\nT1.2-S01 | P | 6 | 1 | SEC,REL | A2,A3 | 2 | 2\nT1.2-S02 | P | 5 | 2 | SEC | A2,A3,A4 | 2 | 1\nT1.2-S03 | P | 3 | 1 | SEC | A2,A3 | 1 | 2\nT1.2-S04 | P | 3 | 1 | SEC | A2,A3 | 0 | 2\nT1.3-K01 | C | 2 | 2 | SEC,OPS | A2 | 1 | 1\nT1.3-K02 | C | 2 | 2 | REL,SEC | A2,A3 | 2 | 1\nT1.3-K03 | C | 2 | 2 | SEC,COST | A2,A4 | 1 | 1",
+  "error": null,
+  "stop": "end_turn",
+  "usage": {
+   "input_tokens": 3361,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 4888,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 903,
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  }
+ },
+ {
+  "coder": "B",
+  "run": 1,
+  "batch": 1,
+  "text": "T1.3-K04 | C | 2 | 2 | SEC | A2,A4 | 2 | 1\nT1.3-S01 | P | 5 | 1 | SEC,OPS | A1,A2,A4 | 1 | 2\nT1.3-S02 | P | 3 | 1 | SEC | A2,A3 | 2 | 2\nT1.3-S03 | P | 3 | 1 | SEC | A2,A3 | 2 | 2\nT1.3-S04 | P | 3 | 1 | SEC | A2,A3 | 1 | 2\nT1.3-S05 | P | 3 | 1 | SEC,REL | A2,A3 | 2 | 1\nT1.3-S06 | P | 3 | 1 | SEC,COST,OPS | A2,A3 | 2 | 1\nT1.3-S07 | P | 3 | 1 | SEC,OPS | A2 | 1 | 2\nT2.1-K01 | C | 2 | 2 | PERF,OPS | A2,A3 | 1 | 2\nT2.1-K02 | F | 2 | 2 | OPS,REL | A2 | 2 | 2\nT2.1-K03 | C | 2 | 2 | PERF,COST | A2,A4 | 2 | 1\nT2.1-K04 | C | 2 | 2 | REL,PERF,OPS | A2,A3,A4 | 2 | 0\nT2.1-K05 | C | 2 | 2 | REL,PERF,OPS | A2,A3 | 1 | 0\nT2.1-K06 | C | 2 | 2 | REL,PERF,COST | A2,A4 | 2 | 0\nT2.1-K07 | P | 3 | 2 | PERF,COST | A2,A4 | 2 | 1\nT2.1-K08 | P | 3 | 1 | OPS,PERF | A2,A3,A6 | 1 | 1\nT2.1-K09 | C | 2 | 2 | REL,PERF | A2,A3 | 2 | 1\nT2.1-K10 | C | 2 | 2 | REL,SEC,PERF | A2,A3 | 2 | 0\nT2.1-K11 | C | 2 | 2 | REL,PERF,OPS | A2,A3 | 1 | 1\nT2.1-K12 | C | 2 | 2 | COST,OPS,PERF | A2,A3,A4 | 1 | 1\nT2.1-K13 | F | 2 | 2 | PERF,COST | A2,A4 | 2 | 1\nT2.1-K14 | C | 2 | 2 | OPS,REL | A2,A3 | 1 | 2\nT2.1-K15 | P | 5 | 2 | PERF,REL,COST | A2,A4 | 2 | 1\nT2.1-K16 | C | 2 | 2 | OPS,REL | A2,A3 | 1 | 2",
+  "error": null,
+  "stop": "end_turn",
+  "usage": {
+   "input_tokens": 3360,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 4888,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 989,
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  }
+ },
+ {
+  "coder": "B",
+  "run": 1,
+  "batch": 2,
+  "text": "T2.1-S01 | P | 6 | 1 | REL,PERF,OPS | A1,A2,A3 | 2 | 1\nT2.1-S02 | P | 5 | 1 | REL,PERF,COST | A1,A2,A4 | 2 | 1\nT2.1-S03 | P | 3 | 2 | REL,PERF | A1,A2 | 1 | 2\nT2.1-S04 | P | 5 | 2 | PERF,COST,OPS | A2,A4 | 1 | 2\nT2.1-S05 | P | 5 | 2 | PERF,COST,OPS | A2,A4 | 1 | 2\nT2.1-S06 | P | 5 | 2 | PERF,COST,REL | A1,A2,A4 | 2 | 1\nT2.1-S07 | P | 3 | 2 | PERF,OPS | A2 | 1 | 2\nT2.2-K01 | F | 2 | 2 | REL,PERF | A2,A3 | 2 | 2\nT2.2-K02 | F | 2 | 2 | OPS,PERF | A2 | 1 | 2\nT2.2-K03 | C | 2 | 2 | REL,SEC | A3 | 2 | 1\nT2.2-K04 | C | 2 | 2 | REL,COST | A1,A2,A4 | 1 | 1\nT2.2-K05 | C | 2 | 1 | REL,PERF | A3 | 1 | 0\nT2.2-K06 | C | 2 | 2 | REL | A2,A3 | 1 | 1\nT2.2-K07 | C | 2 | 2 | OPS,REL | A2,A6 | 1 | 0\nT2.2-K08 | C | 2 | 2 | REL,PERF | A2,A3 | 2 | 1\nT2.2-K09 | C | 2 | 2 | PERF,REL | A2 | 1 | 1\nT2.2-K10 | F | 2 | 2 | REL,OPS | A1,A3 | 1 | 2\nT2.2-K11 | C | 2 | 2 | REL,COST,PERF | A2,A4 | 2 | 1\nT2.2-K12 | F | 2 | 2 | OPS,PERF | A2,A6 | 1 | 2\nT2.2-S01 | P | 5 | 1 | OPS,REL,SEC | A2,A3,A4 | 1 | 1\nT2.2-S02 | P | 5 | 2 | REL | A1,A2,A3 | 2 | 2\nT2.2-S03 | P | 4 | 1 | REL,OPS | A1,A4 | 1 | 0\nT2.2-S04 | P | 3 | 1 | REL | A3,A6 | 2 | 1\nT2.2-S05 | P | 3 | 1 | REL,SEC | A2,A3 | 2 | 1",
+  "error": null,
+  "stop": "end_turn",
+  "usage": {
+   "input_tokens": 3509,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 4888,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 979,
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  }
+ },
+ {
+  "coder": "B",
+  "run": 1,
+  "batch": 3,
+  "text": "T2.2-S06 | P | 5 | 1 | REL,COST | A1,A2,A4 | 1 | 1\nT2.2-S07 | P | 3 | 1 | REL,OPS | A2,A3 | 0 | 2\nT2.2-S08 | P | 3 | 1 | REL,PERF | A2 | 2 | 2\nT3.1-K01 | C | 2 | 2 | REL,PERF | A1,A2 | 0 | 1\nT3.1-K02 | F | 2 | 2 | PERF,COST | A2 | 2 | 2\nT3.1-K03 | C | 2 | 2 | PERF | A1,A2 | 2 | 0\nT3.1-S01 | P | 5 | 1 | PERF | A1,A2,A4 | 2 | 2\nT3.1-S02 | P | 5 | 1 | PERF,REL | A1,A2,A4 | 2 | 2\nT3.2-K01 | F | 2 | 2 | PERF,COST | A2 | 1 | 2\nT3.2-K02 | C | 2 | 2 | PERF,REL | A1,A3 | 1 | 1\nT3.2-K03 | C | 2 | 2 | REL,PERF | A2,A3 | 1 | 0\nT3.2-K04 | C | 2 | 2 | PERF,REL,COST | A2,A3 | 2 | 2\nT3.2-K05 | C | 2 | 2 | PERF,COST,OPS | A2,A3 | 1 | 1\nT3.2-K06 | C | 2 | 2 | OPS,PERF | A2 | 1 | 2\nT3.2-S01 | P | 6 | 1 | REL,PERF | A3,A6 | 1 | 0\nT3.2-S02 | P | 3 | 1 | PERF,OPS | A2,A3 | 2 | 1\nT3.2-S03 | P | 5 | 1 | PERF,COST | A1,A2,A4 | 2 | 2\nT3.2-S04 | P | 5 | 1 | PERF,COST | A1,A2,A4,A5 | 2 | 2\nT3.3-K01 | F | 2 | 2 | REL,PERF | A1,A3 | 2 | 2\nT3.3-K02 | C | 2 | 2 | PERF,COST | A2,A3 | 2 | 1\nT3.3-K03 | C | 2 | 2 | PERF | A1,A2 | 2 | 0\nT3.3-K04 | C | 2 | 2 | PERF,COST | A1,A5 | 1 | 2\nT3.3-K05 | C | 2 | 2 | PERF,REL | A2,A3 | 1 | 1\nT3.3-K06 | F | 2 | 2 | PERF,OPS | A2 | 1 | 2",
+  "error": null,
+  "stop": "end_turn",
+  "usage": {
+   "input_tokens": 3551,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 4888,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 964,
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  }
+ },
+ {
+  "coder": "B",
+  "run": 1,
+  "batch": 4,
+  "text": "T3.3-K07 | F | 2 | 2 | REL,PERF | A2 | 2 | 1\nT3.3-K08 | C | 2 | 2 | PERF,COST | A1,A2 | 2 | 1\nT3.3-S01 | P | 3 | 1 | REL,PERF | A2,A3 | 2 | 2\nT3.3-S02 | P | 6 | 1 | PERF,REL | A2,A3 | 2 | 1\nT3.3-S03 | P | 5 | 2 | PERF,COST | A1,A2,A4 | 2 | 2\nT3.3-S04 | P | 5 | 2 | PERF,COST | A1,A2,A4 | 2 | 2\nT3.3-S05 | P | 3 | 1 | PERF,COST | A2,A3 | 1 | 1\nT3.4-K01 | F | 2 | 2 | PERF | A2 | 2 | 2\nT3.4-K02 | P | 6 | 1 | REL,SEC,PERF | A2,A3 | 2 | 1\nT3.4-K03 | C | 2 | 2 | REL,PERF | A2 | 2 | 1\nT3.4-K04 | F | 2 | 2 | SEC,REL | A2 | 0 | 2\nT3.4-S01 | P | 6 | 1 | REL,PERF,SEC | A2,A3 | 2 | 1\nT3.4-S02 | P | 5 | 1 | PERF,REL,COST | A1,A2,A4 | 2 | 1\nT3.4-S03 | P | 5 | 1 | PERF,REL,COST | A1,A2,A3,A4 | 2 | 1\nT3.4-S04 | P | 5 | 2 | PERF,REL | A2,A4 | 2 | 1\nT3.5-K01 | F | 2 | 2 | PERF | A2 | 0 | 2\nT3.5-K02 | C | 2 | 2 | PERF | A1,A2 | 1 | 0\nT3.5-K03 | F | 2 | 2 | PERF,OPS | A2 | 0 | 2\nT3.5-K04 | F | 2 | 2 | PERF | A2 | 0 | 2\nT3.5-K05 | C | 2 | 2 | SEC | A2 | 1 | 1\nT3.5-K06 | C | 2 | 2 | PERF,COST | A1,A2 | 1 | 0\nT3.5-K07 | F | 2 | 2 | PERF | A2 | 1 | 2\nT3.5-S01 | P | 6 | 1 | SEC,PERF | A2,A3 | 0 | 1\nT3.5-S02 | P | 6 | 1 | PERF,REL | A2,A3 | 1 | 1",
+  "error": null,
+  "stop": "end_turn",
+  "usage": {
+   "input_tokens": 3491,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 4888,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 947,
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  }
+ },
+ {
+  "coder": "B",
+  "run": 1,
+  "batch": 5,
+  "text": "T3.5-S03 | P | 6 | 1 | PERF,COST | A2,A3 | 0 | 1\nT3.5-S04 | P | 3 | 1 | OPS | NONE | 0 | 1\nT3.5-S05 | P | 5 | 2 | PERF,COST | A2,A4 | 1 | 2\nT3.5-S06 | P | 3 | 2 | PERF | A2 | 1 | 2\nT3.5-S07 | P | 3 | 1 | PERF,COST | NONE | 0 | 1\nT4.1-K01 | F | 2 | 2 | COST,SEC | A2 | 1 | 2\nT4.1-K02 | F | 2 | 2 | COST,OPS | A5 | 1 | 2\nT4.1-K03 | F | 2 | 2 | COST,OPS | A5 | 2 | 2\nT4.1-K04 | F | 2 | 2 | COST,PERF | A2 | 2 | 2\nT4.1-K05 | C | 2 | 2 | REL,COST | A2,A3 | 1 | 1\nT4.1-K06 | F | 2 | 2 | PERF,COST | A2 | 1 | 2\nT4.1-K07 | C | 2 | 2 | COST,OPS | A2,A5 | 2 | 0\nT4.1-K08 | F | 2 | 2 | COST,OPS | NONE | 0 | 2\nT4.1-K09 | C | 2 | 2 | PERF,COST | A1,A2 | 2 | 0\nT4.1-K10 | C | 2 | 2 | COST | A2,A5 | 2 | 1\nT4.1-K11 | C | 2 | 2 | PERF,COST | A2 | 2 | 0\nT4.1-S01 | P | 6 | 1 | COST,PERF | A2,A3,A5 | 2 | 1\nT4.1-S02 | P | 3 | 2 | COST,PERF | A1,A5 | 2 | 1\nT4.1-S03 | P | 5 | 2 | COST | A4,A5 | 1 | 2\nT4.1-S04 | P | 5 | 2 | REL,COST | A1,A4 | 1 | 1\nT4.1-S05 | P | 3 | 1 | COST,OPS | A2,A5 | 2 | 2\nT4.1-S06 | P | 5 | 2 | REL,COST | A2,A4 | 1 | 2\nT4.1-S07 | P | 5 | 2 | COST,OPS | A2,A4 | 0 | 2\nT4.1-S08 | P | 5 | 2 | COST,PERF | A2,A4,A5 | 2 | 2",
+  "error": null,
+  "stop": "end_turn",
+  "usage": {
+   "input_tokens": 3419,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 4888,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 920,
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  }
+ },
+ {
+  "coder": "B",
+  "run": 1,
+  "batch": 6,
+  "text": "T4.1-S09 | P | 5 | 1 | COST,SUS | A2,A4,A5 | 2 | 2\nT4.1-S10 | P | 5 | 2 | COST,PERF | A2,A4,A5 | 2 | 2\nT4.2-K01 | F | 2 | 2 | COST,OPS | A5 | 1 | 2\nT4.2-K02 | F | 2 | 2 | COST,OPS | A5 | 2 | 2\nT4.2-K03 | F | 2 | 2 | REL,COST,PERF | A1,A3 | 2 | 2\nT4.2-K04 | F | 2 | 2 | COST | A2,A4,A5 | 2 | 2\nT4.2-K05 | C | 2 | 2 | PERF,COST | A2 | 1 | 1\nT4.2-K06 | F | 2 | 2 | COST,OPS | NONE | 0 | 2\nT4.2-K07 | F | 2 | 2 | COST,PERF | A2,A5 | 2 | 2\nT4.2-K08 | C | 2 | 2 | COST,PERF,SUS | A2,A3,A4 | 1 | 1\nT4.2-K09 | C | 2 | 2 | COST,REL,PERF | A2,A3 | 2 | 1\nT4.2-S01 | P | 5 | 2 | PERF,COST,REL | A2,A4 | 2 | 2\nT4.2-S02 | P | 5 | 2 | PERF,COST,REL | A2,A4 | 2 | 1\nT4.2-S03 | P | 5 | 2 | COST,PERF | A2,A4,A5 | 2 | 2\nT4.2-S04 | P | 5 | 1 | REL,COST | A1,A4 | 2 | 0\nT4.2-S05 | P | 3 | 2 | COST,PERF | A2,A5 | 2 | 2\nT4.2-S06 | P | 3 | 2 | COST,PERF | A2,A5 | 2 | 2\nT4.3-K01 | F | 2 | 2 | COST,OPS | A5 | 1 | 2\nT4.3-K02 | F | 2 | 2 | COST,OPS | A5 | 2 | 2\nT4.3-K03 | C | 2 | 2 | PERF,COST | A2,A3,A4 | 2 | 0\nT4.3-K04 | C | 2 | 2 | COST,SEC | A1,A2 | 1 | 0\nT4.3-K05 | C | 2 | 2 | COST,PERF | A1,A5 | 2 | 1\nT4.3-K06 | C | 2 | 2 | PERF,REL | A2,A3 | 1 | 1\nT4.3-K07 | F | 2 | 2 | COST,PERF | A2 | 2 | 2",
+  "error": null,
+  "stop": "end_turn",
+  "usage": {
+   "input_tokens": 3534,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 4888,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 969,
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  }
+ },
+ {
+  "coder": "B",
+  "run": 1,
+  "batch": 7,
+  "text": "T4.3-K08 | C | 2 | 2 | REL,PERF,COST | A2,A4 | 2 | 1\nT4.3-K09 | C | 2 | 2 | COST,PERF | A2,A4 | 2 | 1\nT4.3-S01 | P | 6 | 1 | REL,COST | A2,A4,A5 | 2 | 1\nT4.3-S02 | P | 5 | 2 | COST,OPS | A2,A4 | 2 | 1\nT4.3-S03 | P | 5 | 2 | COST,PERF | A2,A4,A5 | 2 | 2\nT4.3-S04 | P | 5 | 2 | COST,PERF | A2,A4 | 1 | 2\nT4.3-S05 | P | 3 | 1 | OPS,REL | A3 | 1 | 1\nT4.4-K01 | F | 2 | 2 | COST,OPS | A5 | 1 | 2\nT4.4-K02 | F | 2 | 2 | COST,OPS | A5 | 2 | 2\nT4.4-K03 | C | 2 | 2 | REL,PERF,COST | A2,A3 | 2 | 1\nT4.4-K04 | F | 2 | 2 | COST,SEC | A2,A4,A5 | 2 | 2\nT4.4-K05 | C | 2 | 2 | SEC,REL,COST | A2 | 0 | 1\nT4.4-K06 | C | 2 | 2 | REL,COST,SEC | A2,A3 | 0 | 1\nT4.4-K07 | C | 2 | 2 | REL,PERF,COST | A2 | 2 | 1\nT4.4-S01 | P | 5 | 1 | COST,REL | A2,A4,A5 | 2 | 2\nT4.4-S02 | P | 5 | 1 | COST,SEC,REL | A2,A4 | 0 | 2\nT4.4-S03 | P | 5 | 1 | COST,PERF | A2,A3,A4,A5 | 1 | 2\nT4.4-S04 | P | 6 | 1 | PERF,COST | A1,A2,A4 | 2 | 1\nT4.4-S05 | P | 5 | 1 | COST,PERF,OPS | A4,A6 | 2 | 1\nT4.4-S06 | P | 5 | 1 | REL,PERF,COST | A2,A4 | 1 | 1\nT4.4-S07 | P | 5 | 1 | COST,PERF,REL | A2,A4,A5 | 0 | 2",
+  "error": null,
+  "stop": "end_turn",
+  "usage": {
+   "input_tokens": 3389,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 4888,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 876,
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  }
+ },
+ {
+  "coder": "A",
+  "run": 2,
+  "batch": 0,
+  "text": "T1.1-K01 | F | 2 | 2 | SEC | NONE | 0 | 2\nT1.1-K02 | F | 2 | 2 | SEC | A2 | 1 | 2\nT1.1-K03 | F | 2 | 2 | REL,PERF | A1,A3 | 2 | 2\nT1.1-K04 | C | 2 | 2 | SEC | A2 | 2 | 1\nT1.1-K05 | C | 2 | 2 | SEC | A1 | 2 | 1\nT1.1-S01 | P | 3 | 1 | SEC | A2 | 2 | 2\nT1.1-S02 | P | 6 | 1 | SEC | A2,A3 | 2 | 2\nT1.1-S03 | P | 6 | 1 | SEC | A2,A3 | 1 | 2\nT1.1-S04 | P | 6 | 1 | SEC,OPS | A2,A3 | 0 | 2\nT1.1-S05 | P | 5 | 1 | SEC | A2,A4 | 1 | 2\nT1.1-S06 | P | 5 | 1 | SEC | A2,A4 | 0 | 2\nT1.2-K01 | F | 2 | 2 | SEC | A2 | 2 | 1\nT1.2-K02 | F | 2 | 2 | SEC,PERF | A2 | 1 | 2\nT1.2-K03 | C | 2 | 2 | SEC | A2,A3 | 2 | 1\nT1.2-K04 | C | 2 | 2 | SEC | A2 | 2 | 0\nT1.2-K05 | F | 2 | 2 | SEC | A2 | 1 | 2\nT1.2-K06 | F | 2 | 2 | SEC | A1 | 1 | 0\nT1.2-S01 | P | 6 | 1 | SEC,REL | A2,A3 | 2 | 2\nT1.2-S02 | P | 5 | 1 | SEC,REL | A1,A2,A3 | 2 | 1\nT1.2-S03 | P | 3 | 1 | SEC | A2,A3 | 1 | 2\nT1.2-S04 | P | 6 | 1 | SEC | A2,A3 | 0 | 1\nT1.3-K01 | C | 2 | 2 | SEC | A1,A2 | 1 | 0\nT1.3-K02 | C | 2 | 2 | REL | A1,A2 | 1 | 0\nT1.3-K03 | C | 2 | 2 | SEC | A1 | 1 | 0",
+  "error": null,
+  "stop": "end_turn",
+  "usage": {
+   "input_tokens": 3361,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 4888,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 875,
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  }
+ },
+ {
+  "coder": "A",
+  "run": 2,
+  "batch": 1,
+  "text": "T1.3-K04 | C | 2 | 1 | SEC | A2,A4 | 2 | 1\nT1.3-S01 | P | 3 | 1 | SEC | A2,A4 | 1 | 1\nT1.3-S02 | P | 3 | 1 | SEC | A2 | 2 | 1\nT1.3-S03 | P | 3 | 1 | SEC | A2 | 2 | 1\nT1.3-S04 | P | 3 | 1 | SEC | A2 | 1 | 1\nT1.3-S05 | P | 3 | 1 | REL | A2 | 1 | 1\nT1.3-S06 | P | 3 | 1 | SEC | A2,A4 | 1 | 1\nT1.3-S07 | P | 3 | 1 | SEC | A2 | 1 | 1\nT2.1-K01 | F | 2 | 2 | PERF,OPS | A2,A3 | 1 | 2\nT2.1-K02 | F | 2 | 2 | OPS,REL | A2 | 1 | 2\nT2.1-K03 | C | 2 | 2 | PERF,COST | A2,A4 | 1 | 1\nT2.1-K04 | C | 2 | 2 | PERF,REL | A2,A3,A4 | 1 | 0\nT2.1-K05 | C | 2 | 2 | PERF,REL | A2,A3 | 1 | 0\nT2.1-K06 | C | 2 | 2 | PERF,COST | A2,A4 | 2 | 0\nT2.1-K07 | P | 2 | 2 | PERF | A2 | 2 | 1\nT2.1-K08 | P | 2 | 2 | OPS | A2 | 0 | 0\nT2.1-K09 | C | 2 | 2 | REL,PERF | A2,A3 | 2 | 0\nT2.1-K10 | C | 2 | 2 | REL,PERF | A2,A3 | 2 | 0\nT2.1-K11 | C | 2 | 2 | REL,PERF | A2,A3 | 1 | 0\nT2.1-K12 | F | 2 | 2 | COST,OPS | A2,A4 | 1 | 2\nT2.1-K13 | C | 2 | 2 | PERF,COST | A2 | 2 | 0\nT2.1-K14 | F | 2 | 2 | OPS | A2 | 0 | 2\nT2.1-K15 | P | 3 | 2 | PERF,REL | A2,A4 | 1 | 2\nT2.1-K16 | F | 2 | 2 | OPS | A2 | 0 | 2",
+  "error": null,
+  "stop": "end_turn",
+  "usage": {
+   "input_tokens": 3360,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 4888,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 895,
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  }
+ },
+ {
+  "coder": "A",
+  "run": 2,
+  "batch": 2,
+  "text": "item_id | D1 | D2 | D3 | D4 | D5 | D6 | D7\nT2.1-S01 | C | 6 | 1 | REL,PERF | A2,A3 | 1 | 1\nT2.1-S02 | P | 5 | 1 | PERF,COST,REL | A2,A4 | 2 | 1\nT2.1-S03 | C | 5 | 1 | REL,PERF | A2,A4 | 1 | 1\nT2.1-S04 | C | 5 | 1 | PERF,COST,OPS | A2,A4 | 1 | 2\nT2.1-S05 | C | 5 | 1 | PERF,COST,OPS | A2,A4 | 1 | 2\nT2.1-S06 | C | 5 | 1 | PERF,COST,REL | A1,A2 | 2 | 1\nT2.1-S07 | F | 3 | 1 | PERF,COST | A2 | 1 | 2\nT2.2-K01 | F | 2 | 2 | REL | A1,A2 | 2 | 2\nT2.2-K02 | F | 2 | 2 | PERF,COST | A2 | 0 | 2\nT2.2-K03 | C | 2 | 2 | NONE | A1,A3 | 2 | 0\nT2.2-K04 | C | 2 | 2 | REL | A1,A4 | 1 | 1\nT2.2-K05 | C | 2 | 2 | REL,PERF | A2,A3 | 1 | 0\nT2.2-K06 | C | 2 | 2 | REL | A2,A3 | 2 | 1\nT2.2-K07 | C | 2 | 2 | OPS,REL | A2 | 1 | 0\nT2.2-K08 | C | 2 | 2 | REL,PERF | A2,A3 | 2 | 1\nT2.2-K09 | F | 2 | 2 | PERF,REL | A2 | 1 | 2\nT2.2-K10 | F | 2 | 2 | REL,OPS | A1 | 1 | 2\nT2.2-K11 | C | 2 | 2 | REL,SUS | A2,A4 | 2 | 1\nT2.2-K12 | F | 2 | 2 | OPS | A2 | 1 | 2\nT2.2-S01 | P | 5 | 1 | REL,OPS | A2,A4 | 1 | 1\nT2.2-S02 | C | 5 | 1 | REL | A2,A4 | 2 | 1\nT2.2-S03 | P | 4 | 1 | REL,OPS | A1,A4 | 1 | 1\nT2.2-S04 | P | 6 | 1 | REL | A3,A4 | 2 | 1\nT2.2-S05 | P | 3 | 1 | REL | A3 | 2 | 1",
+  "error": null,
+  "stop": "end_turn",
+  "usage": {
+   "input_tokens": 3509,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 4888,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 955,
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  }
+ },
+ {
+  "coder": "A",
+  "run": 2,
+  "batch": 3,
+  "text": "T2.2-S06 | P | 5 | 1 | REL | A2,A4 | 1 | 1\nT2.2-S07 | P | 3 | 1 | REL | A2,A6 | 1 | 2\nT2.2-S08 | P | 5 | 1 | REL,COST,OPS | A2,A4 | 1 | 2\nT3.1-K01 | F | 2 | 2 | PERF,COST | A2 | 0 | 2\nT3.1-K02 | F | 2 | 2 | PERF | A2 | 2 | 2\nT3.1-K03 | C | 2 | 2 | PERF | A1,A2 | 2 | 0\nT3.1-S01 | P | 5 | 1 | PERF | A1,A2,A4 | 2 | 1\nT3.1-S02 | P | 5 | 1 | PERF,COST | A2,A4 | 2 | 1\nT3.2-K01 | F | 2 | 2 | PERF,COST | A2 | 1 | 2\nT3.2-K02 | C | 2 | 2 | PERF | A2 | 1 | 0\nT3.2-K03 | C | 2 | 2 | PERF,REL | A2 | 1 | 1\nT3.2-K04 | F | 2 | 2 | PERF,COST | A2 | 2 | 2\nT3.2-K05 | F | 2 | 2 | PERF,COST | A2 | 1 | 2\nT3.2-K06 | F | 2 | 2 | PERF,OPS | A2 | 1 | 2\nT3.2-S01 | P | 3 | 1 | PERF,REL | A2,A3 | 1 | 1\nT3.2-S02 | P | 3 | 1 | PERF,OPS | A1,A4 | 2 | 1\nT3.2-S03 | P | 5 | 1 | PERF,COST | A2,A4 | 2 | 1\nT3.2-S04 | P | 5 | 1 | PERF,COST | A2,A4 | 2 | 1\nT3.3-K01 | F | 2 | 2 | REL,PERF | A1,A2 | 2 | 2\nT3.3-K02 | F | 2 | 2 | PERF | A2 | 1 | 2\nT3.3-K03 | C | 2 | 2 | PERF | A1,A2 | 2 | 0\nT3.3-K04 | F | 2 | 2 | PERF,COST | A2,A5 | 2 | 2\nT3.3-K05 | F | 2 | 2 | PERF,REL | A2 | 1 | 2\nT3.3-K06 | F | 2 | 2 | PERF | A2 | 1 | 2",
+  "error": null,
+  "stop": "end_turn",
+  "usage": {
+   "input_tokens": 3551,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 4888,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 907,
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  }
+ },
+ {
+  "coder": "A",
+  "run": 2,
+  "batch": 4,
+  "text": "T3.3-K07 | C | 2 | 2 | PERF,REL | A2 | 2 | 2\nT3.3-K08 | F | 2 | 2 | PERF | A2 | 2 | 2\nT3.3-S01 | P | 3 | 1 | PERF,REL | A2,A3 | 1 | 2\nT3.3-S02 | P | 6 | 1 | PERF,REL | A2,A3 | 2 | 1\nT3.3-S03 | P | 5 | 2 | PERF,COST | A2,A4 | 1 | 2\nT3.3-S04 | P | 5 | 2 | PERF,COST | A2,A4 | 1 | 2\nT3.3-S05 | P | 3 | 1 | PERF | A2,A3 | 1 | 2\nT3.4-K01 | F | 2 | 2 | PERF | A2 | 2 | 2\nT3.4-K02 | P | 2 | 1 | PERF,REL | A2,A3 | 2 | 1\nT3.4-K03 | C | 2 | 2 | PERF,REL | A2 | 2 | 1\nT3.4-K04 | F | 2 | 2 | NONE | A2 | 0 | 2\nT3.4-S01 | P | 6 | 1 | PERF,REL | A3 | 2 | 1\nT3.4-S02 | P | 5 | 1 | PERF,REL | A4 | 2 | 1\nT3.4-S03 | P | 5 | 1 | PERF,REL,COST | A2,A4 | 1 | 1\nT3.4-S04 | P | 5 | 2 | PERF,REL | A2,A4 | 2 | 1\nT3.5-K01 | F | 2 | 2 | PERF | A2 | 0 | 2\nT3.5-K02 | C | 2 | 2 | PERF | A1 | 0 | 1\nT3.5-K03 | F | 2 | 2 | PERF | A2 | 0 | 2\nT3.5-K04 | F | 2 | 2 | PERF | A2 | 0 | 2\nT3.5-K05 | C | 2 | 2 | SEC | A2 | 0 | 1\nT3.5-K06 | F | 2 | 1 | PERF | A1 | 0 | 1\nT3.5-K07 | F | 2 | 2 | PERF | A2 | 0 | 2\nT3.5-S01 | P | 6 | 1 | SEC,PERF | A2,A3 | 0 | 1\nT3.5-S02 | P | 6 | 1 | PERF,REL | A2,A3 | 0 | 1",
+  "error": null,
+  "stop": "end_turn",
+  "usage": {
+   "input_tokens": 3491,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 4888,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 890,
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  }
+ },
+ {
+  "coder": "A",
+  "run": 2,
+  "batch": 5,
+  "text": "T3.5-S03 | P | 6 | 1 | COST,PERF | A2,A3 | 1 | 1\nT3.5-S04 | P | 3 | 1 | NONE | NONE | 0 | 1\nT3.5-S05 | P | 5 | 2 | PERF,COST | A2,A4 | 0 | 1\nT3.5-S06 | P | 5 | 2 | PERF,COST | A2,A4 | 0 | 1\nT3.5-S07 | P | 3 | 1 | PERF | NONE | 0 | 1\nT4.1-K01 | F | 2 | 2 | COST | A2 | 0 | 2\nT4.1-K02 | F | 2 | 2 | COST,OPS | A2 | 0 | 2\nT4.1-K03 | F | 2 | 2 | COST,OPS | A2 | 0 | 2\nT4.1-K04 | F | 2 | 2 | COST,PERF | A2 | 1 | 2\nT4.1-K05 | C | 2 | 2 | REL,COST | A2 | 1 | 1\nT4.1-K06 | F | 2 | 2 | PERF,COST | A2 | 0 | 2\nT4.1-K07 | C | 2 | 2 | COST | A2 | 1 | 0\nT4.1-K08 | F | 2 | 2 | COST | A2 | 0 | 2\nT4.1-K09 | C | 2 | 2 | PERF,COST | A1,A2 | 1 | 0\nT4.1-K10 | C | 2 | 2 | COST | A2 | 1 | 1\nT4.1-K11 | C | 2 | 2 | NONE | A1,A2 | 1 | 0\nT4.1-S01 | P | 6 | 1 | COST,PERF | A2,A3,A4 | 1 | 1\nT4.1-S02 | P | 5 | 1 | COST,PERF | A1,A4 | 2 | 0\nT4.1-S03 | P | 5 | 1 | COST | A4,A5 | 1 | 1\nT4.1-S04 | P | 5 | 1 | COST,PERF | A1,A4 | 1 | 1\nT4.1-S05 | P | 3 | 1 | COST | A2 | 1 | 2\nT4.1-S06 | P | 5 | 1 | REL,COST | A2,A4 | 1 | 1\nT4.1-S07 | P | 5 | 1 | COST | A2,A4 | 1 | 1\nT4.1-S08 | P | 5 | 1 | COST | A2,A4 | 1 | 1",
+  "error": null,
+  "stop": "end_turn",
+  "usage": {
+   "input_tokens": 3419,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 4888,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 885,
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  }
+ },
+ {
+  "coder": "A",
+  "run": 2,
+  "batch": 6,
+  "text": "T4.1-S09 | P | 5 | 1 | COST | A2,A4,A5 | 1 | 1\nT4.1-S10 | P | 5 | 1 | COST | A2,A4,A5 | 2 | 1\nT4.2-K01 | F | 2 | 2 | COST,OPS | A5 | 1 | 2\nT4.2-K02 | F | 2 | 2 | COST,OPS | A5 | 1 | 2\nT4.2-K03 | F | 2 | 2 | REL,PERF | A1,A3 | 2 | 2\nT4.2-K04 | F | 2 | 2 | COST | A4,A5 | 1 | 2\nT4.2-K05 | C | 2 | 2 | PERF | A2,A4 | 0 | 1\nT4.2-K06 | F | 2 | 2 | NONE | NONE | 0 | 2\nT4.2-K07 | F | 2 | 2 | PERF,COST | A2,A4 | 2 | 2\nT4.2-K08 | C | 2 | 2 | PERF,COST,OPS | A2,A4 | 1 | 1\nT4.2-K09 | C | 2 | 2 | REL,PERF,COST | A2,A4 | 2 | 1\nT4.2-S01 | P | 5 | 1 | REL,PERF,COST | A2,A4 | 2 | 2\nT4.2-S02 | P | 5 | 1 | REL,PERF,COST | A2,A4 | 2 | 1\nT4.2-S03 | P | 5 | 1 | COST,PERF | A2,A4,A5 | 1 | 2\nT4.2-S04 | C | 4 | 1 | REL | A1,A4 | 1 | 0\nT4.2-S05 | P | 5 | 1 | COST,PERF | A2,A4,A5 | 2 | 2\nT4.2-S06 | P | 5 | 1 | COST,PERF | A2,A4,A5 | 2 | 2\nT4.3-K01 | F | 2 | 2 | COST,OPS | A5 | 1 | 2\nT4.3-K02 | F | 2 | 2 | COST,OPS | A5 | 1 | 2\nT4.3-K03 | C | 2 | 2 | PERF,COST | A2,A4 | 1 | 1\nT4.3-K04 | C | 2 | 2 | COST,SEC | A1,A4 | 0 | 0\nT4.3-K05 | P | 2 | 2 | COST,PERF | A1,A4,A5 | 1 | 2\nT4.3-K06 | C | 2 | 2 | PERF,REL | A2,A4 | 1 | 1\nT4.3-K07 | F | 2 | 2 | COST,PERF | A2,A4 | 2 | 1",
+  "error": null,
+  "stop": "end_turn",
+  "usage": {
+   "input_tokens": 3534,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 4888,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 955,
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  }
+ },
+ {
+  "coder": "A",
+  "run": 2,
+  "batch": 7,
+  "text": "T4.3-K08 | C | 2 | 2 | REL,COST | A2,A4 | 2 | 1\nT4.3-K09 | F | 2 | 2 | COST,PERF | A2,A4 | 2 | 1\nT4.3-S01 | P | 6 | 1 | REL,COST | A2,A3,A4 | 1 | 1\nT4.3-S02 | F | 5 | 2 | COST,PERF | A2,A4 | 0 | 1\nT4.3-S03 | C | 5 | 2 | COST,PERF | A2,A4,A5 | 2 | 1\nT4.3-S04 | F | 5 | 2 | COST,PERF | A2,A4,A5 | 0 | 1\nT4.3-S05 | P | 3 | 1 | REL,COST | A3 | 0 | 1\nT4.4-K01 | F | 2 | 2 | COST,OPS | A5 | 0 | 2\nT4.4-K02 | F | 2 | 2 | COST,OPS | A5 | 0 | 2\nT4.4-K03 | C | 2 | 2 | REL,PERF,COST | A2,A3 | 2 | 1\nT4.4-K04 | F | 2 | 2 | COST | A2,A4,A5 | 2 | 1\nT4.4-K05 | C | 2 | 2 | REL,SEC,COST | A2,A4 | 0 | 0\nT4.4-K06 | C | 2 | 2 | REL,PERF,COST | A2,A3,A4 | 1 | 1\nT4.4-K07 | F | 2 | 2 | PERF,COST | A2 | 1 | 1\nT4.4-S01 | P | 3 | 1 | REL,COST | A2,A3,A4 | 2 | 1\nT4.4-S02 | P | 5 | 1 | REL,SEC,COST | A2,A4 | 0 | 1\nT4.4-S03 | P | 5 | 1 | PERF,COST | A2,A3,A4 | 1 | 2\nT4.4-S04 | C | 5 | 1 | PERF,COST | A2,A4 | 2 | 1\nT4.4-S05 | P | 5 | 1 | COST,PERF,OPS | A6 | 1 | 1\nT4.4-S06 | P | 5 | 1 | REL,PERF,COST | A2,A4 | 1 | 1\nT4.4-S07 | P | 5 | 1 | PERF,COST | A2,A4,A5 | 1 | 1",
+  "error": null,
+  "stop": "end_turn",
+  "usage": {
+   "input_tokens": 3389,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 4888,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 861,
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  }
+ },
+ {
+  "coder": "B",
+  "run": 2,
+  "batch": 0,
+  "text": "T1.1-K01 | C | 2 | 2 | SEC,OPS | NONE | 0 | 1\nT1.1-K02 | F | 2 | 2 | SEC | A2 | 2 | 2\nT1.1-K03 | F | 2 | 2 | REL,PERF | A1,A2,A3 | 2 | 2\nT1.1-K04 | C | 2 | 2 | SEC | A2,A4,A6 | 2 | 1\nT1.1-K05 | C | 2 | 2 | SEC,OPS | A1,A4 | 2 | 1\nT1.1-S01 | P | 3 | 1 | SEC | A2 | 1 | 2\nT1.1-S02 | P | 6 | 1 | SEC | A2,A3 | 2 | 2\nT1.1-S03 | P | 6 | 1 | SEC | A2,A3 | 1 | 2\nT1.1-S04 | P | 6 | 1 | SEC,OPS | NONE | 0 | 2\nT1.1-S05 | P | 5 | 2 | SEC | A2,A4 | 2 | 2\nT1.1-S06 | P | 5 | 2 | SEC | A2,A4 | 0 | 1\nT1.2-K01 | C | 2 | 2 | SEC | A2,A3 | 2 | 1\nT1.2-K02 | F | 2 | 2 | SEC,PERF | A2 | 1 | 2\nT1.2-K03 | C | 2 | 2 | SEC | A2,A3 | 2 | 1\nT1.2-K04 | C | 2 | 2 | SEC | A2,A3 | 2 | 1\nT1.2-K05 | F | 2 | 2 | SEC | A2 | 1 | 2\nT1.2-K06 | F | 2 | 2 | SEC | A1,A4 | 2 | 0\nT1.2-S01 | P | 6 | 1 | SEC,REL | A2,A3 | 2 | 2\nT1.2-S02 | P | 5 | 1 | SEC,REL | A2,A3,A4 | 2 | 1\nT1.2-S03 | P | 3 | 1 | SEC | A2,A3 | 1 | 2\nT1.2-S04 | P | 3 | 1 | SEC,REL | A2 | 0 | 2\nT1.3-K01 | C | 2 | 2 | SEC,OPS | A1,A2 | 1 | 1\nT1.3-K02 | C | 2 | 2 | REL,SEC | A1,A2,A4 | 2 | 1\nT1.3-K03 | C | 2 | 2 | SEC,COST | A1,A2 | 1 | 1",
+  "error": null,
+  "stop": "end_turn",
+  "usage": {
+   "input_tokens": 3361,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 4888,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 918,
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  }
+ },
+ {
+  "coder": "B",
+  "run": 2,
+  "batch": 1,
+  "text": "T1.3-K04 | C | 2 | 2 | SEC | A2,A4 | 2 | 1\nT1.3-S01 | P | 5 | 1 | SEC,OPS | A1,A2,A4 | 1 | 2\nT1.3-S02 | P | 3 | 1 | SEC | A2,A3 | 2 | 2\nT1.3-S03 | P | 3 | 1 | SEC | A2,A3 | 2 | 2\nT1.3-S04 | P | 3 | 1 | SEC | A2,A3 | 1 | 2\nT1.3-S05 | P | 3 | 1 | SEC,REL | A2,A3 | 2 | 1\nT1.3-S06 | P | 3 | 1 | SEC,COST,OPS | A2,A3 | 2 | 1\nT1.3-S07 | P | 3 | 1 | SEC,OPS | A2 | 1 | 2\nT2.1-K01 | P | 2 | 2 | PERF,OPS | A2,A3 | 1 | 2\nT2.1-K02 | F | 2 | 2 | OPS,REL | A2 | 2 | 2\nT2.1-K03 | C | 2 | 2 | PERF,COST | A2,A4 | 2 | 1\nT2.1-K04 | C | 2 | 2 | REL,PERF,OPS | A2,A3 | 1 | 0\nT2.1-K05 | C | 2 | 2 | REL,PERF,OPS | A2,A3 | 1 | 1\nT2.1-K06 | C | 2 | 2 | PERF,REL,COST | A2,A4 | 2 | 0\nT2.1-K07 | P | 3 | 2 | PERF,COST | A2,A3 | 2 | 1\nT2.1-K08 | P | 3 | 1 | OPS,PERF | A2,A3,A6 | 1 | 1\nT2.1-K09 | C | 2 | 2 | REL,PERF | A2,A3 | 2 | 1\nT2.1-K10 | C | 2 | 2 | REL,SEC,PERF | A2,A3 | 2 | 0\nT2.1-K11 | C | 2 | 2 | REL,PERF,OPS | A2,A3 | 1 | 1\nT2.1-K12 | C | 2 | 2 | COST,OPS,PERF | A2,A3 | 1 | 1\nT2.1-K13 | F | 2 | 2 | PERF,COST | A2,A4 | 2 | 1\nT2.1-K14 | C | 2 | 2 | OPS,REL | A2,A3 | 1 | 2\nT2.1-K15 | P | 5 | 2 | PERF,REL,COST | A2,A4 | 2 | 1\nT2.1-K16 | C | 2 | 2 | OPS,REL | A2,A3 | 1 | 2",
+  "error": null,
+  "stop": "end_turn",
+  "usage": {
+   "input_tokens": 3360,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 4888,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 983,
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  }
+ },
+ {
+  "coder": "B",
+  "run": 2,
+  "batch": 2,
+  "text": "T2.1-S01 | P | 6 | 1 | REL,PERF,OPS | A1,A2,A3 | 2 | 1\nT2.1-S02 | P | 5 | 1 | REL,PERF,COST | A1,A2,A4 | 2 | 1\nT2.1-S03 | P | 3 | 2 | REL,PERF | A1,A2 | 1 | 2\nT2.1-S04 | P | 5 | 2 | PERF,OPS,COST | A2,A4 | 1 | 2\nT2.1-S05 | P | 5 | 2 | PERF,OPS,COST | A2,A4 | 1 | 2\nT2.1-S06 | P | 5 | 1 | PERF,REL,COST | A1,A2,A4 | 2 | 1\nT2.1-S07 | P | 3 | 2 | PERF,OPS | A2 | 2 | 2\nT2.2-K01 | F | 2 | 2 | REL,PERF | A2,A3 | 2 | 2\nT2.2-K02 | F | 2 | 2 | OPS,PERF | A2 | 1 | 2\nT2.2-K03 | C | 2 | 2 | REL,SEC | A3 | 2 | 0\nT2.2-K04 | C | 2 | 2 | REL,COST | A2,A4 | 1 | 1\nT2.2-K05 | C | 2 | 2 | REL,PERF | A3 | 1 | 0\nT2.2-K06 | C | 2 | 2 | REL | A2,A3 | 1 | 1\nT2.2-K07 | C | 2 | 2 | OPS,REL | A3,A6 | 1 | 0\nT2.2-K08 | C | 2 | 2 | REL,PERF | A2,A3 | 2 | 1\nT2.2-K09 | C | 2 | 2 | PERF,REL | A2,A3 | 1 | 1\nT2.2-K10 | F | 2 | 2 | REL,OPS | A1,A2 | 1 | 2\nT2.2-K11 | F | 2 | 2 | REL,COST,PERF | A2,A4 | 2 | 1\nT2.2-K12 | F | 2 | 2 | OPS | A2,A6 | 1 | 2\nT2.2-S01 | P | 5 | 1 | OPS,REL,SEC | A2,A4 | 1 | 1\nT2.2-S02 | P | 3 | 2 | REL | A1,A2,A3 | 2 | 2\nT2.2-S03 | P | 4 | 1 | REL,OPS | A1,A4 | 1 | 0\nT2.2-S04 | P | 3 | 1 | REL | A3,A6 | 2 | 1\nT2.2-S05 | P | 3 | 1 | REL,SEC | A2,A3 | 2 | 1",
+  "error": null,
+  "stop": "end_turn",
+  "usage": {
+   "input_tokens": 3509,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 4888,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 972,
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  }
+ },
+ {
+  "coder": "B",
+  "run": 2,
+  "batch": 3,
+  "text": "T2.2-S06 | P | 5 | 1 | REL,COST | A1,A2,A4 | 1 | 1\nT2.2-S07 | P | 3 | 1 | REL,OPS | A2,A3 | 1 | 2\nT2.2-S08 | P | 3 | 1 | REL,PERF,OPS | A2,A3 | 2 | 2\nT3.1-K01 | C | 2 | 2 | REL,PERF | A1,A2 | 0 | 1\nT3.1-K02 | F | 2 | 2 | PERF,COST | A2 | 2 | 2\nT3.1-K03 | C | 2 | 2 | PERF | A1,A2 | 2 | 0\nT3.1-S01 | P | 5 | 1 | PERF,COST | A1,A2,A4 | 2 | 2\nT3.1-S02 | P | 5 | 1 | PERF,REL | A1,A2,A4 | 2 | 2\nT3.2-K01 | F | 2 | 2 | PERF,COST | A2 | 1 | 2\nT3.2-K02 | C | 2 | 2 | PERF,REL | A1,A2,A3 | 1 | 1\nT3.2-K03 | C | 2 | 2 | REL,PERF | A2,A3 | 1 | 0\nT3.2-K04 | C | 2 | 2 | PERF,REL,COST | A2,A3 | 2 | 2\nT3.2-K05 | C | 2 | 2 | PERF,COST,OPS | A2,A3 | 1 | 1\nT3.2-K06 | C | 2 | 2 | PERF,OPS | A2,A3 | 1 | 2\nT3.2-S01 | P | 6 | 1 | REL,PERF,OPS | A2,A3 | 1 | 0\nT3.2-S02 | P | 3 | 1 | PERF,OPS,COST | A2,A3 | 2 | 1\nT3.2-S03 | P | 5 | 1 | PERF,COST | A1,A2,A4 | 2 | 2\nT3.2-S04 | P | 5 | 1 | PERF,COST | A1,A2,A4,A5 | 1 | 2\nT3.3-K01 | F | 2 | 2 | REL,PERF | A1,A2,A3 | 2 | 2\nT3.3-K02 | C | 2 | 2 | PERF,COST | A2,A3 | 1 | 1\nT3.3-K03 | C | 2 | 2 | PERF | A1,A2 | 2 | 0\nT3.3-K04 | C | 2 | 2 | PERF,COST | A2,A5 | 1 | 2\nT3.3-K05 | C | 2 | 2 | PERF,REL | A2,A3 | 1 | 1\nT3.3-K06 | F | 2 | 2 | PERF,OPS | A2 | 1 | 2",
+  "error": null,
+  "stop": "end_turn",
+  "usage": {
+   "input_tokens": 3551,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 4888,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 990,
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  }
+ },
+ {
+  "coder": "B",
+  "run": 2,
+  "batch": 4,
+  "text": "T3.3-K07 | C | 2 | 2 | REL,PERF | A2,A3 | 2 | 1\nT3.3-K08 | C | 2 | 2 | PERF,COST | A2,A4 | 2 | 1\nT3.3-S01 | P | 3 | 1 | REL,PERF | A2,A3 | 2 | 2\nT3.3-S02 | P | 6 | 1 | REL,PERF | A2,A3,A4 | 2 | 1\nT3.3-S03 | P | 5 | 2 | PERF,OPS | A2,A4 | 2 | 2\nT3.3-S04 | P | 5 | 2 | PERF,COST | A2,A4 | 2 | 2\nT3.3-S05 | P | 3 | 1 | PERF,COST | A2,A3 | 1 | 1\nT3.4-K01 | F | 2 | 2 | PERF,COST | A2 | 2 | 2\nT3.4-K02 | P | 6 | 1 | REL,SEC,PERF | A2,A3 | 2 | 1\nT3.4-K03 | C | 2 | 2 | REL,PERF | A2,A3 | 2 | 1\nT3.4-K04 | F | 2 | 2 | SEC,REL | A2 | 0 | 2\nT3.4-S01 | P | 6 | 1 | REL,PERF,SEC | A3 | 2 | 1\nT3.4-S02 | P | 5 | 1 | REL,PERF,COST | A1,A2,A4 | 2 | 1\nT3.4-S03 | P | 5 | 1 | PERF,REL,COST | A1,A2,A3 | 2 | 1\nT3.4-S04 | P | 5 | 2 | PERF,REL | A2,A4 | 2 | 1\nT3.5-K01 | F | 2 | 2 | PERF,COST | A2 | 0 | 2\nT3.5-K02 | C | 2 | 2 | PERF,REL | A1,A2 | 0 | 0\nT3.5-K03 | F | 2 | 2 | OPS,PERF | A2 | 0 | 2\nT3.5-K04 | F | 2 | 2 | OPS,PERF | A2 | 0 | 2\nT3.5-K05 | C | 2 | 2 | SEC | A2,A3 | 1 | 1\nT3.5-K06 | C | 2 | 2 | PERF,COST | A1,A2 | 1 | 0\nT3.5-K07 | F | 2 | 2 | PERF,REL | A2 | 0 | 2\nT3.5-S01 | P | 3 | 1 | SEC,PERF | A3 | 0 | 1\nT3.5-S02 | P | 6 | 1 | PERF,REL | A2,A3 | 1 | 1",
+  "error": null,
+  "stop": "end_turn",
+  "usage": {
+   "input_tokens": 3491,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 4888,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 961,
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  }
+ },
+ {
+  "coder": "B",
+  "run": 2,
+  "batch": 5,
+  "text": "T3.5-S03 | P | 6 | 1 | PERF,COST | A2,A3 | 1 | 1\nT3.5-S04 | P | 3 | 1 | OPS | NONE | 0 | 1\nT3.5-S05 | P | 5 | 2 | PERF,COST | A2 | 1 | 2\nT3.5-S06 | P | 3 | 1 | PERF | A2 | 1 | 2\nT3.5-S07 | P | 3 | 1 | PERF,COST | NONE | 0 | 1\nT4.1-K01 | F | 2 | 2 | COST,SEC | A2 | 1 | 2\nT4.1-K02 | F | 2 | 2 | COST,OPS | A5 | 1 | 2\nT4.1-K03 | F | 2 | 2 | COST,OPS | A5 | 2 | 2\nT4.1-K04 | F | 2 | 2 | COST,PERF | A2 | 2 | 2\nT4.1-K05 | C | 2 | 2 | REL,COST | A2,A3 | 1 | 1\nT4.1-K06 | F | 2 | 2 | PERF,COST | A2 | 1 | 2\nT4.1-K07 | C | 2 | 2 | COST,SUS | A2,A3 | 2 | 0\nT4.1-K08 | F | 2 | 2 | COST,OPS | NONE | 0 | 2\nT4.1-K09 | C | 2 | 2 | PERF,COST | A1,A2 | 2 | 0\nT4.1-K10 | C | 2 | 2 | COST,SUS | A2 | 2 | 1\nT4.1-K11 | C | 2 | 2 | PERF,COST | A2 | 2 | 0\nT4.1-S01 | P | 6 | 1 | COST,PERF | A2,A3 | 2 | 1\nT4.1-S02 | P | 5 | 2 | COST,PERF | A1,A5 | 2 | 1\nT4.1-S03 | P | 5 | 2 | COST | A4,A5 | 1 | 2\nT4.1-S04 | P | 5 | 2 | COST,REL | A1,A2 | 1 | 1\nT4.1-S05 | P | 3 | 1 | COST,SUS | A2,A3 | 2 | 2\nT4.1-S06 | P | 5 | 2 | REL,COST | A2,A4 | 1 | 2\nT4.1-S07 | P | 5 | 2 | COST,OPS | A2 | 1 | 2\nT4.1-S08 | P | 5 | 2 | COST,PERF | A2,A4 | 2 | 2",
+  "error": null,
+  "stop": "end_turn",
+  "usage": {
+   "input_tokens": 3419,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 4888,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 909,
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  }
+ },
+ {
+  "coder": "B",
+  "run": 2,
+  "batch": 6,
+  "text": "T4.1-S09 | P | 5 | 1 | COST,PERF | A2,A4,A5 | 2 | 2\nT4.1-S10 | P | 5 | 2 | COST | A2,A4,A5 | 2 | 2\nT4.2-K01 | F | 2 | 2 | COST,OPS | A5 | 1 | 2\nT4.2-K02 | F | 2 | 2 | COST,OPS | A5 | 2 | 2\nT4.2-K03 | F | 2 | 2 | REL,PERF | A1,A3 | 2 | 2\nT4.2-K04 | F | 2 | 2 | COST | A2,A4,A5 | 2 | 2\nT4.2-K05 | C | 2 | 2 | PERF,COST | A2 | 1 | 1\nT4.2-K06 | F | 2 | 2 | COST | NONE | 0 | 2\nT4.2-K07 | F | 2 | 2 | COST,PERF | A2,A5 | 2 | 2\nT4.2-K08 | C | 2 | 2 | COST,PERF,SUS | A2,A3 | 1 | 1\nT4.2-K09 | C | 2 | 2 | COST,REL,PERF | A2,A3 | 2 | 1\nT4.2-S01 | P | 5 | 2 | COST,PERF,REL | A2,A4 | 2 | 2\nT4.2-S02 | P | 5 | 2 | COST,PERF,REL | A2,A4 | 2 | 1\nT4.2-S03 | P | 5 | 2 | COST,PERF | A2,A4,A5 | 2 | 2\nT4.2-S04 | P | 5 | 1 | REL,COST | A1,A4 | 2 | 0\nT4.2-S05 | P | 3 | 2 | COST,PERF | A2,A5 | 2 | 2\nT4.2-S06 | P | 3 | 2 | COST,PERF | A2,A5 | 2 | 2\nT4.3-K01 | F | 2 | 2 | COST,OPS | A5 | 1 | 2\nT4.3-K02 | F | 2 | 2 | COST,OPS | A5 | 2 | 2\nT4.3-K03 | C | 2 | 2 | PERF,COST | A2,A3 | 2 | 0\nT4.3-K04 | C | 2 | 2 | COST,SEC | A2 | 1 | 0\nT4.3-K05 | P | 2 | 2 | COST,PERF | A1,A5 | 2 | 1\nT4.3-K06 | C | 2 | 2 | PERF,REL | A2,A3 | 1 | 1\nT4.3-K07 | F | 2 | 2 | COST,PERF | A2 | 1 | 2",
+  "error": null,
+  "stop": "end_turn",
+  "usage": {
+   "input_tokens": 3534,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 4888,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 949,
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  }
+ },
+ {
+  "coder": "B",
+  "run": 2,
+  "batch": 7,
+  "text": "T4.3-K08 | C | 2 | 2 | REL,PERF,COST | A2,A4 | 2 | 1\nT4.3-K09 | F | 2 | 2 | PERF,COST | A2,A4 | 2 | 2\nT4.3-S01 | P | 6 | 1 | REL,COST,OPS | A2,A3,A5 | 2 | 1\nT4.3-S02 | P | 5 | 2 | PERF,COST | A2,A4 | 2 | 1\nT4.3-S03 | P | 5 | 2 | COST,PERF | A2,A4,A5 | 2 | 2\nT4.3-S04 | P | 5 | 2 | COST,PERF | A2,A4,A5 | 1 | 2\nT4.3-S05 | P | 3 | 1 | OPS,REL,COST | A3 | 1 | 1\nT4.4-K01 | F | 2 | 2 | COST,OPS | A5 | 0 | 2\nT4.4-K02 | F | 2 | 2 | COST,OPS | A5 | 1 | 2\nT4.4-K03 | C | 2 | 2 | REL,PERF | A2,A3 | 2 | 1\nT4.4-K04 | F | 2 | 2 | COST,SEC | A2,A4,A5 | 2 | 2\nT4.4-K05 | C | 2 | 2 | REL,SEC,COST | A2 | 0 | 1\nT4.4-K06 | C | 2 | 2 | REL,PERF,COST | A2,A3 | 0 | 1\nT4.4-K07 | F | 2 | 2 | REL,PERF | A2 | 1 | 1\nT4.4-S01 | P | 3 | 1 | COST,REL | A2,A4,A5 | 2 | 2\nT4.4-S02 | P | 3 | 1 | COST,REL,PERF | A2,A4 | 0 | 2\nT4.4-S03 | P | 3 | 1 | COST,PERF | A2,A3,A5 | 1 | 2\nT4.4-S04 | P | 6 | 1 | PERF,COST | A1,A2,A4 | 2 | 1\nT4.4-S05 | P | 5 | 1 | COST,PERF,OPS | A4,A6 | 2 | 1\nT4.4-S06 | P | 5 | 2 | REL,COST,PERF | A2,A4 | 1 | 1\nT4.4-S07 | P | 5 | 2 | PERF,COST,REL | A2,A4,A5 | 0 | 2",
+  "error": null,
+  "stop": "end_turn",
+  "usage": {
+   "input_tokens": 3389,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 4888,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 877,
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard"
+  }
+ }
+]
