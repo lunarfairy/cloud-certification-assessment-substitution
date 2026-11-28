@@ -56,7 +56,7 @@ python code/scripts/09_manuscript_numbers.py results tex
 
 ## External Data Source
 
-The official AWS Certified Solutions Architect -- Associate (SAA-C03) Exam Guide (version 1.1) is publicly available from Amazon Web Services and is not redistributed here for copyright reasons. Running `01_parse_exam_guide.py` on the vendor PDF regenerates `guide_text.txt` and `saa_c03_items.csv`.
+The official AWS Certified Solutions Architect -- Associate (SAA-C03) Exam Guide (version 1.1, October 2026; parsed PDF SHA-256 `899045209953a436c0fe9bcd71fbf5f748a34f5771888e4a8cefc5a6aa275924`) is publicly available from Amazon Web Services and is not redistributed here for copyright reasons. The parsed 189 statements used in Study 1 are preserved in `data/alignment_coding/saa_c03_items.csv`; running `01_parse_exam_guide.py` on the vendor PDF regenerates `guide_text.txt` and `saa_c03_items.csv`.
 
 ## License
 
